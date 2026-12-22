@@ -1,0 +1,138 @@
+.reviews {
+  background-color: #191919;
+
+  .container {
+    @media (min-width: 678px) {
+      padding-left: 43px;
+      padding-right: 43px;
+    }
+    @media (min-width: 1320px) {
+      display: grid;
+      grid-template-columns: 823px 1fr;
+      grid-template-rows: auto 1fr;
+      column-gap: 140px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+
+  &__title {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+
+    @media (min-width: 678px) {
+      font-size: 30px;
+      letter-spacing: 0.6px;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 54px;
+      letter-spacing: 1.08px;
+      margin-bottom: 48px;
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+
+  &__pic {
+    display: block;
+    margin-bottom: 24px;
+
+    @media (min-width: 678px) {
+      margin-bottom: 28px;
+    }
+    @media (min-width: 1320px) {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+      margin-left: -20px;
+      margin-bottom: 0;
+    }
+  }
+
+  &__img {
+    height: 170px;
+    object-fit: cover;
+
+    @media (min-width: 678px) {
+      height: 378px;
+    }
+    @media (min-width: 1320px) {
+      height: 543px;
+    }
+  }
+
+  &__body {
+    @media (min-width: 1320px) {
+      grid-column: 2;
+      grid-row: 2;
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__subtitle {
+    color: #DF3D3A;
+    font-family: Gilroy;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    margin-bottom: 16px;
+
+    @media (min-width: 678px) {
+      font-size: 20px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__text {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    margin-bottom: 32px;
+
+    @media (min-width: 678px) {
+      font-size: 16px;
+      width: 475px;
+      margin-bottom: 40px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 20px;
+      line-height: 145%;
+      width: 250px;
+      margin-bottom: 0;
+    }
+  }
+
+  &__pages {
+    color: rgba(255, 255, 255, 0.2);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    word-spacing: 12px;
+
+    @media (min-width: 1320px) {
+      font-size: 20px;
+      margin-top: auto;
+    }
+  }
+
+  &__current {
+    color: #DF3D3A;
+  }
+}

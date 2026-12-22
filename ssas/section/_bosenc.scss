@@ -1,0 +1,147 @@
+.hero {
+    padding-top: 32px;
+    padding-bottom: 52px;
+    background-color: black;
+    @media (min-width: 678px) {
+        padding-top: 51.50px;
+        padding-bottom: 101px;
+    }
+
+    @media (min-width: 1320px) {
+        padding-top: 81px;
+        padding-bottom: 159px;
+    }
+
+    & .container {
+        @media (min-width:678px) {
+            display: flex;
+            justify-content: space-between;
+           
+        }
+    }
+    &__desk {
+color: rgba(255, 255, 255, 0.80);
+font-family: Gilroy;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 125%;
+margin-bottom: 16px;
+width: 190.0px;
+
+
+
+@media (min-width:678px) {
+
+line-height: 145%;
+font-size: 16px;
+width: 220px;
+}
+ 
+@media (min-width: 1320px) {
+    font-size: 16px;
+    margin-bottom: 36px;
+}
+    }
+
+
+    &__text {
+color: rgba(255, 255, 255, 0.80);
+font-family: Gilroy;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 125%;
+width: 110.0px;
+margin-bottom: 32px;
+margin-top: 32px;
+
+
+
+@media (min-width: 678px) {
+    font-size: 16px;
+    line-height: 145%;
+    margin-bottom: 105px;
+    
+}
+
+@media (min-width:1320px) {
+    font-size: 16px;
+    margin-bottom: 94px;
+}
+    }
+
+    &__title {
+        color: #E7E7E7;
+font-family: Gilroy;
+font-size: 34px;
+font-style: normal;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0.68px;
+text-transform: uppercase;
+margin-bottom: 32px;
+
+@media (min-width:678px) {
+    letter-spacing: 0.84px;
+    font-size: 42px;
+    margin-bottom: 40px;
+    width: 289.0px;
+}
+
+@media (min-width:1320px) {
+    letter-spacing: 1.48px;
+    font-size: 74px;
+    margin-bottom: 86px;
+    width: 674.0px;
+    
+}
+    }
+
+    &__btn {
+background: #DF3D3A;
+width: 280.0px;
+height: 58.0px;
+color: rgba(255, 255, 255, 0.90);
+font-family: Gilroy;
+font-size: 16px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+letter-spacing: 0.32px;
+text-transform: uppercase;
+border: none;
+
+@media (min-width:1320px) {
+    width: 400.0px;
+    height: 68.0px;
+
+}
+    }
+
+    &__box {
+        
+        @media (min-width:1320px) {
+            margin-left: 110px;
+        }
+    }
+
+    .hero__pic {
+width: 280.0px;
+height: 240.0px;
+margin-top: 32px;
+@media (min-width:678px) {
+     width: 300.0px;
+            height: 394.0px;
+            margin: 0;
+}
+
+@media (min-width:1320px) {
+    width: 700.0px;
+    height: 598.0px;
+} 
+    }
+}
+
+
+

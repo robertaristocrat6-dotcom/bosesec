@@ -1,0 +1,118 @@
+.bosear {
+  display: none;
+  background-color: #191919;
+
+  @media (min-width: 678px) {
+    display: block;
+    padding-top: 150px;
+  }
+  @media (min-width: 1320px) {
+    padding-top: 160px;
+  }
+
+  .container {
+    @media (min-width: 678px) {
+      display: grid;
+      grid-template-columns: 355px 1fr;
+      align-items: start;
+    }
+    @media (min-width: 1320px) {
+      grid-template-columns: 654px 1fr;
+    }
+  }
+
+  &__wrap {
+    @media (min-width: 678px) {
+      padding-left: 40px;
+    }
+    @media (min-width: 1320px) {
+      padding-left: 159px;
+    }
+  }
+
+  &__title {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+
+    @media (min-width: 678px) {
+      font-size: 30px;
+      letter-spacing: 0.6px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 54px;
+      letter-spacing: 1.08px;
+    }
+  }
+
+  &__subtitle {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    margin-top: 32px;
+    margin-bottom: 16px;
+
+    @media (min-width: 678px) {
+      font-size: 20px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 28px;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__text {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+
+    @media (min-width: 678px) {
+      font-size: 16px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 20px;
+      line-height: 145%;
+      width: 450px;
+    }
+  }
+
+  &__pic {
+    @media (min-width: 678px) {
+      display: block;
+      margin-right: -15px;
+    }
+    @media (min-width: 1320px) {
+      margin-right: -20px;
+    }
+  }
+
+  &__img {
+    width: 280.0px;
+height: 495.0px;
+
+    @media (min-width: 678px) {
+      width: 354.0px;
+height: 297.0px;
+
+      object-fit: cover;
+    }
+    @media (min-width: 1320px) {
+      
+  width: 700.0px;
+height: 586.0px;
+
+    }
+  }
+}

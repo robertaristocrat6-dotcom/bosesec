@@ -1,0 +1,66 @@
+.history {
+background: #191919;
+padding-bottom: 52px;
+
+@media (min-width:1320px) {
+    padding-bottom: 170px;
+}
+
+
+
+    &__title{
+        margin-bottom: 32px;
+        color: #E7E7E7;
+font-family: Gilroy;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: 120%;
+letter-spacing: 0.48px;
+text-transform: uppercase;
+max-width:150px;
+    }
+
+    &__text {
+        color: rgba(255, 255, 255, 0.80);
+font-family: Gilroy;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 125%;
+margin-bottom: 32px;
+    }
+ &__img {
+    @media (min-width: 678px) {
+      width: 220.0px;
+height: 250.0px;
+
+      object-fit: cover;
+    }
+    @media (min-width: 1320px) {
+      width: 220.0px;
+height: 270.0px;
+
+    }
+  }
+    &__destription {
+        color: #E7E7E7;
+font-family: Gilroy;
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 125%;
+margin-top: 24px;
+margin-bottom: 16px;
+    }
+
+    &__sub-title {
+        color: rgba(255, 255, 255, 0.40);
+font-family: Gilroy;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 125%;
+
+    }
+}

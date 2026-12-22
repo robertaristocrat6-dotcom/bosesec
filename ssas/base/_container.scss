@@ -1,0 +1,20 @@
+.container {
+    width: 300px;
+    margin: 0 auto;
+    outline: 1px solid red;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    @media (min-width:678px) {
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 678px;
+}
+
+@media (min-width:1320px) {
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 1320px;
+}
+}
+

@@ -1,0 +1,229 @@
+.feedback {
+  background-color: #191919;
+  padding-bottom: 16px;
+  padding-top: 88px;
+
+  &__pic {
+    display: block;
+    width: 280px;
+    margin: 0 auto 28px;
+
+    @media (min-width: 678px) {
+      width: 574px;
+      margin-bottom: 0;
+    }
+    @media (min-width: 1320px) {
+      width: 100%;
+    }
+  }
+
+  &__img {
+    height: 232px;
+    object-fit: cover;
+
+    @media (min-width: 678px) {
+      height: 318px;
+    }
+    @media (min-width: 1320px) {
+      height: 480px;
+    }
+  }
+
+  .container {
+    @media (min-width: 678px) {
+      padding-top: 90px;
+      padding-left: 52px;
+      padding-right: 52px;
+    }
+    @media (min-width: 1320px) {
+      display: grid;
+      grid-template-columns: 1fr 468px;
+      align-items: start;
+      padding-top: 150px;
+      padding-left: 176px;
+      padding-right: 173px;
+    }
+  }
+
+  &__title {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+
+    @media (min-width: 678px) {
+      font-size: 30px;
+      letter-spacing: 0.6px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 54px;
+      letter-spacing: 1.08px;
+      margin-bottom: 32px;
+    }
+  }
+
+  &__text {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    margin-bottom: 32px;
+
+    @media (min-width: 678px) {
+      color: #E7E7E7;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 20px;
+      line-height: 145%;
+      width: 350px;
+      margin-bottom: 0;
+    }
+  }
+
+  &__input {
+    display: block;
+    width: 100%;
+    height: 48px;
+    margin-bottom: 20px;
+    padding: 0;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: transparent;
+    outline: none;
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+
+    @media (min-width: 678px) {
+      height: 44px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 1320px) {
+      height: 52px;
+      margin-bottom: 22px;
+      font-size: 16px;
+    }
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.2);
+    }
+
+    &:focus {
+      border-bottom-color: #DF3D3A;
+    }
+
+    // поле для сообщения
+    &--area {
+      height: 96px;
+      padding-top: 12px;
+      resize: none;
+
+      @media (min-width: 678px) {
+        height: 98px;
+      }
+      @media (min-width: 1320px) {
+        height: 130px;
+        padding-top: 14px;
+      }
+    }
+  }
+
+  &__agree {
+    display: flex;
+    align-items: center;
+    margin-top: 32px;
+    cursor: pointer;
+
+    @media (min-width: 678px) {
+      margin-top: 36px;
+    }
+    @media (min-width: 1320px) {
+      margin-top: 40px;
+    }
+  }
+
+  &__check {
+    flex-shrink: 0;
+    appearance: none;
+    width: 28px;
+    height: 28px;
+    margin: 0 24px 0 0;
+    border: 1px solid #E7E7E7;
+    background-color: transparent;
+    cursor: pointer;
+
+    @media (min-width: 678px) {
+      width: 26px;
+      height: 26px;
+    }
+    @media (min-width: 1320px) {
+      width: 28px;
+      height: 28px;
+    }
+
+    &:checked {
+      background-color: #DF3D3A;
+      box-shadow: inset 0 0 0 5px #191919;
+    }
+  }
+
+  &__agree-text {
+    color: rgba(255, 255, 255, 0.9);
+    font-family: Gilroy;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+
+    @media (min-width: 1320px) {
+      font-size: 14px;
+    }
+  }
+
+  &__link {
+    color: #E7E7E7;
+    text-decoration: underline;
+  }
+
+  &__btn {
+    display: block;
+    width: 100%;
+    height: 58px;
+    margin-top: 40px;
+    border: 1px solid #DF3D3A;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    @media (min-width: 678px) {
+      width: 260px;
+      height: 52px;
+      margin-top: 48px;
+    }
+    @media (min-width: 1320px) {
+      width: 100%;
+      height: 60px;
+      margin-top: 80px;
+    }
+  }
+}

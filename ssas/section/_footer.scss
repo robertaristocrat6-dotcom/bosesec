@@ -1,0 +1,90 @@
+.footer {
+  background-color: #191919;
+  padding-top: 40px;
+  padding-bottom: 40px;
+
+  @media (min-width: 678px) {
+    padding-top: 90px;
+    padding-bottom: 50px;
+  }
+  @media (min-width: 1320px) {
+    padding-top: 160px;
+    padding-bottom: 70px;
+  }
+
+  .container {
+    @media (min-width: 678px) {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-left: 52px;
+      padding-right: 52px;
+    }
+    @media (min-width: 1320px) {
+      align-items: center;
+      padding-left: 176px;
+      padding-right: 73px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+    justify-content: space-between;
+    row-gap: 27px;
+    margin-bottom: 56px;
+
+    @media (min-width: 678px) {
+      grid-template-columns: 210px auto;
+      justify-content: start;
+      row-gap: 22px;
+      margin-bottom: 0;
+    }
+    @media (min-width: 1320px) {
+      display: flex;
+      gap: 46px;
+    }
+  }
+
+  // на телефоне правая колонка выровнена по правому краю
+  &__item {
+    &:nth-child(n + 4) {
+      text-align: right;
+
+      @media (min-width: 678px) {
+        text-align: left;
+      }
+    }
+  }
+
+  &__link {
+    color: rgba(255, 255, 255, 0.2);
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+
+    @media (min-width: 678px) {
+      font-size: 12px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 14px;
+    }
+  }
+
+  &__phone {
+    display: block;
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+
+    @media (min-width: 1320px) {
+      font-size: 16px;
+    }
+  }
+}

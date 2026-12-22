@@ -1,0 +1,105 @@
+.bosesim {
+background-color: #191919;
+    &__title{
+        color: #E7E7E7;
+font-family: Gilroy;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: 120%;
+letter-spacing: 0.48px;
+text-transform: uppercase;
+margin-bottom: 32px;
+    }
+
+    &__img {
+        width: 280.0px;
+        height: 265.0px;
+
+    }
+
+&__btnbox{
+    display: flex;
+}
+
+    &__btnblbox {
+        fill: #1D1D1D;
+stroke-width: 1px;
+stroke: rgba(255, 255, 255, 0.80);
+width: 44.0px;
+height: 44.0px;
+display: flex;
+align-items: center;
+justify-content:center;
+border-radius: 50%;
+    }
+
+    
+    &__btnbl {
+fill: #000;
+stroke-width: 2px;
+stroke: #DF3D3A;
+width: 32.0px;
+height: 32.0px;
+border-radius: 50%;
+
+    }
+
+    &__btnwhbox {
+        fill: rgba(255, 255, 255, 0.80);
+stroke-width: 1px;
+stroke: rgba(255, 255, 255, 0.80);
+width: 44.0px;
+height: 44.0px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content:center;
+    }
+
+    &__btnwh{
+        fill: rgba(255, 255, 255, 0.80);
+width: 32.0px;
+height: 32.0px;
+border-radius: 50%;
+    }
+
+    &__item {
+        color: rgba(255, 255, 255, 0.80);
+font-family: Gilroy;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 125%;
+
+    }
+
+    &__subtitle {
+        color: #DF3D3A;
+font-family: Gilroy;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: 120%;
+letter-spacing: 0.48px;
+text-transform: uppercase;
+
+    }
+
+    &__btn {
+        background: #DF3D3A;
+color: rgba(255, 255, 255, 0.90);
+font-family: Gilroy;
+font-size: 16px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+letter-spacing: 0.32px;
+text-transform: uppercase;
+border:none;
+width: 280.0px;
+height: 58.0px;
+
+
+    }
+}

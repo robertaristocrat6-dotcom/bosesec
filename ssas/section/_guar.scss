@@ -1,0 +1,145 @@
+.guar {
+  background-color: #191919;
+  padding-top: 52px;
+  padding-bottom: 52px;
+
+  @media (min-width: 678px) {
+    padding-top: 92px;
+    padding-bottom: 100px;
+  }
+  @media (min-width: 1320px) {
+    padding-top: 170px;
+    padding-bottom: 170px;
+  }
+
+  .container {
+    @media (min-width: 678px) {
+      position: relative;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      column-gap: 55px;
+      align-items: start;
+    }
+    @media (min-width: 1320px) {
+      grid-template-columns: 500px 1fr;
+      column-gap: 154px;
+    }
+  }
+
+  &__pic {
+    display: none;
+
+    @media (min-width: 678px) {
+      display: block;
+      margin-left: -15px;
+    }
+    @media (min-width: 1320px) {
+      margin-left: -20px;
+    }
+  }
+
+  &__img {
+    @media (min-width: 678px) {
+      height: 388px;
+      object-fit: cover;
+    }
+    @media (min-width: 1320px) {
+      height: 515px;
+    }
+  }
+
+  &__title {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+
+    @media (min-width: 678px) {
+      font-size: 30px;
+      letter-spacing: 0.6px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 54px;
+      letter-spacing: 1.08px;
+      margin-bottom: 40px;
+    }
+  }
+
+  &__item {
+    margin-bottom: 32px;
+
+    @media (min-width: 1320px) {
+      margin-bottom: 40px;
+    }
+
+    &::before {
+      content: "";
+      display: block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #DF3D3A;
+      margin-bottom: 16px;
+    }
+  }
+
+  &__subtitle {
+    color: #E7E7E7;
+    font-family: Gilroy;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    margin-bottom: 16px;
+
+    @media (min-width: 678px) {
+      font-size: 20px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__text {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: Gilroy;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+
+    @media (min-width: 678px) {
+      font-size: 16px;
+    }
+    @media (min-width: 1320px) {
+      font-size: 20px;
+      line-height: 145%;
+      width: 450px;
+    }
+  }
+
+  &__br {
+    @media (min-width: 678px) {
+      display: none;
+    }
+  }
+
+  &__wave {
+    display: none;
+
+    @media (min-width: 1320px) {
+      display: block;
+      position: absolute;
+      right: 20px;
+      bottom: 0;
+      width: 235px;
+      height: 105px;
+    }
+  }
+}
